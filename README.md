@@ -15,6 +15,16 @@ A small Python automation script that watches a Downloads folder and moves files
 - Runs locally on the device.
 - Uses the Python `watchdog` package to monitor filesystem events.
 
+## Workflow
+
+```mermaid
+flowchart LR
+  A[Watched folder] --> B[Filesystem event]
+  B --> C[Read file extension]
+  C --> D[Destination mapping]
+  D --> E[Move file]
+```
+
 ## Requirement
 
 Install the dependency:
