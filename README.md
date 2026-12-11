@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Enzo11/Automaticaally_move_file/main/assets/hero.svg" width="100%" alt="FILE ORGANIZER animated banner" />
+
+</div>
+
 # Automatic File Organizer
 
 A small Python automation script that watches a Downloads folder and moves files into destination folders based on their file extensions.
