@@ -1,7 +1,37 @@
-# Automaticaally_move_file
-This is an Python Automation Script that run on your device and it will check in realtime the download folder to move a particular file to its destination folder on the basis of file extension.
+# Automatic File Organizer
 
+A small Python automation script that watches a Downloads folder and moves files into destination folders based on their file extensions.
 
+## What it does
 
-Requirements:
-pip install watchdog
+- Watches a configured download directory for file activity.
+- Uses file extensions to determine where files should be moved.
+- Runs locally on the device.
+- Uses the Python `watchdog` package to monitor filesystem events.
+
+## Requirement
+
+Install the dependency:
+
+```bash
+python -m pip install watchdog
+```
+
+## Before running
+
+1. Review the script and identify the source directory it watches.
+2. Check the destination-folder mapping.
+3. Update any hard-coded paths for your operating system and user account.
+4. Test with a temporary folder and disposable files before using it on a real Downloads directory.
+
+## Safety notes
+
+This script moves files on your machine. Verify the source and destination paths before running it, and keep a backup of important files. Avoid running it with elevated privileges unless absolutely necessary.
+
+## Status
+
+A small automation experiment. The README documents the original purpose; inspect the current script for exact configuration and runtime behavior.
+
+## License
+
+No license is specified in this repository. All rights reserved unless a license is added.
